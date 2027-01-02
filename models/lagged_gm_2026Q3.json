@@ -3,8 +3,8 @@
   "target": "gm_pct",
   "latest_quarter": "2026Q3",
   "alpha": 10.0,
-  "data_sha256": "597d3e7d619888c9cb224bb8614584676d86f0edc239abcf6d8b7214d103fabb",
-  "trained_at": "2026-11-03T00:11:20+00:00",
+  "data_sha256": "20810e20ad09ff2238275bd271cda55487e56854b5345750ffcb006c8ee1a3f8",
+  "trained_at": "2027-01-02T11:53:26+00:00",
   "coefficients": [
     {
       "feature": "brent_inr_lag0",

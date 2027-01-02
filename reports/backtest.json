@@ -14,12 +14,12 @@
       "skill_vs_seasonal_naive": 0.18847640934211907
     },
     "seasonal_plus_weather": {
-      "mae": 1.8050055116713846,
-      "skill_vs_seasonal_naive": 0.048406035087008026
+      "mae": 1.8460320840020317,
+      "skill_vs_seasonal_naive": 0.02677693845629492
     },
     "all": {
-      "mae": 1.6508250197184513,
-      "skill_vs_seasonal_naive": 0.12968956840645562
+      "mae": 1.633743065334429,
+      "skill_vs_seasonal_naive": 0.13869512799929196
     }
   }
 }

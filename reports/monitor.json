@@ -1,17 +1,17 @@
 {
   "status": "warn",
-  "generated_at": "2026-11-03T00:12:07+00:00",
+  "generated_at": "2027-01-02T11:54:00+00:00",
   "checks": [
     {
       "name": "brent_psi",
-      "value": 4.839,
+      "value": 5.077,
       "threshold": 0.25,
       "status": "warn",
       "detail": "PSI of the last 180 days of Brent against earlier history"
     },
     {
       "name": "brent_out_of_range_share",
-      "value": 0.011,
+      "value": 0.0,
       "threshold": 0.2,
       "status": "ok",
       "detail": "share of recent days outside the historical Brent range"

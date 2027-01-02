@@ -1,26 +1,26 @@
 {
   "brent_daily": {
-    "fetched_at": "2026-10-31T18:31:07+00:00",
-    "rows": 3001,
-    "sha256": "799b42e102ba6a7437045614e527581b219cf005a6a109b988df7f49bbd0789c",
+    "fetched_at": "2027-01-02T11:53:07+00:00",
+    "rows": 3044,
+    "sha256": "3c52772cf1deb74ba067c3dc8fc004230bf77103138ed4a6bfde572dcdcadfb2",
     "source": "FRED DCOILBRENTEU"
   },
   "features_quarterly": {
-    "fetched_at": "2026-11-03T00:10:55+00:00",
+    "fetched_at": "2027-01-02T11:53:10+00:00",
     "rows": 38,
-    "sha256": "597d3e7d619888c9cb224bb8614584676d86f0edc239abcf6d8b7214d103fabb",
+    "sha256": "20810e20ad09ff2238275bd271cda55487e56854b5345750ffcb006c8ee1a3f8",
     "source": "built from snapshots and vbl_quarterly.csv"
   },
   "usdinr_daily": {
-    "fetched_at": "2026-10-31T18:31:07+00:00",
-    "rows": 2952,
-    "sha256": "5956831fb90f801228d5ac6e5658308f18039b08963f6784c587f7d22311fe3e",
+    "fetched_at": "2027-01-02T11:53:07+00:00",
+    "rows": 2994,
+    "sha256": "b76ee745a6dfbda8996db188519b237970e0af9fd46d0f56b50452cea90d7b25",
     "source": "FRED DEXINUS"
   },
   "weather_daily": {
-    "fetched_at": "2026-10-31T18:31:07+00:00",
-    "rows": 4322,
-    "sha256": "f3bad938c00eea9d1aaf53c1c30223f96c3335bcd2195fcd8d7e067e4dfa4b55",
+    "fetched_at": "2027-01-02T11:53:07+00:00",
+    "rows": 4385,
+    "sha256": "26818e665a01bcb623dd902a1b4206253f4e4e9f5b807de30259267ec5a1c900",
     "source": "Open-Meteo archive, population-weighted"
   }
 }
